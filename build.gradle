@@ -1,0 +1,14 @@
+plugins {
+    id 'java'
+}
+
+group = 'io.github.nanoforged'
+version = '1.0-SNAPSHOT'
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    annotationProcessor(compileOnly("org.projectlombok:lombok:1.18.42"))
+}
